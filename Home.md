@@ -1,3 +1,3 @@
-[Setup Guide]
+[[Setup Guide]]
 
-[Guide to Image URLs]
+[[Guide to Image URLs]]
