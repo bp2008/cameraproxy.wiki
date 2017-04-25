@@ -1,17 +1,25 @@
 CameraProxy can open most IP cameras via the `jpg`, `mjpg`, and `vlc_transcode` camera types.  Regardless of which of these camera types you choose, CameraProxy makes the video available in JPEG, WebP, PNG, and M-JPEG formats.  (you can also request an mjpeg stream with WebP or PNG encoding, by using advanced encoding parameters)
 
+## Version Compatibility Note
+
+The `image/` segment of the URL is new since CameraProxy version 1.6
+
+e.g. For CameraProxy 1.6 the correct URL format is:  `http://cameraproxy:44456/image/cameraid.jpg`  
+
+For CameraProxy 1.3.8 and older, the equivalent URL is: `http://cameraproxy:44456/cameraid.jpg`
+
 ## Standard output formats
 
-`http://cameraproxy:44456/cameraid.jpg`  
+`http://cameraproxy:44456/image/cameraid.jpg`  
 JPEG snapshots (supported by practically any web browser)
 
-`http://cameraproxy:44456/cameraid.webp`  
+`http://cameraproxy:44456/image/cameraid.webp`  
 WebP snapshots (supported by Google Chrome)
 
-`http://cameraproxy:44456/cameraid.png`  
+`http://cameraproxy:44456/image/cameraid.png`  
 PNG snapshots (supported by practically any web browser)
 
-`http://cameraproxy:44456/cameraid.mjpg`  
+`http://cameraproxy:44456/image/cameraid.mjpg`  
 [M-JPEG stream](http://en.wikipedia.org/wiki/Motion_JPEG).  Supported by most modern web browsers.  M-JPEG streams one jpeg image after another in the same connection, providing a better frame rate at the cost of higher bandwidth usage.
 
 ----
@@ -39,21 +47,21 @@ A parameter reserved for testing.  Currently, if you pass "red" as the value it 
 
 ### Advanced Encoding Examples
 
-`http://cameraproxy:44456/cameraid.jpg?size=50`
+`http://cameraproxy:44456/image/cameraid.jpg?size=50`
 
-`http://cameraproxy:44456/cameraid.mjpg?maxwidth=320&maxheight=240`
+`http://cameraproxy:44456/image/cameraid.mjpg?maxwidth=320&maxheight=240`
 
-`http://cameraproxy:44456/cameraid.jpg?quality=10`
+`http://cameraproxy:44456/image/cameraid.jpg?quality=10`
 
-`http://cameraproxy:44456/cameraid.jpg?quality=10&format=webp`
+`http://cameraproxy:44456/image/cameraid.jpg?quality=10&format=webp`
 
-`http://cameraproxy:44456/cameraid.mjpg?quality=10&format=webp`
+`http://cameraproxy:44456/image/cameraid.mjpg?quality=10&format=webp`
 
-`http://cameraproxy:44456/cameraid.jpg?rotate=90`
+`http://cameraproxy:44456/image/cameraid.jpg?rotate=90`
 
-`http://cameraproxy:44456/cameraid.webp?format=jpg`
+`http://cameraproxy:44456/image/cameraid.webp?format=jpg`
 
-`http://cameraproxy:44456/cameraid.mjpg?quality=10&maxwidth=1280&maxheight=99999&rotate=180&format=webp`
+`http://cameraproxy:44456/image/cameraid.mjpg?quality=10&maxwidth=1280&maxheight=99999&rotate=180&format=webp`
 
 ## Efficiency
 
