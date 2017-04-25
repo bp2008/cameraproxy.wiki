@@ -1,5 +1,3 @@
-# On-the-Fly Image Conversion
-
 CameraProxy can open most IP cameras via the `jpg`, `mjpg`, and `vlc_transcode` camera types.  Regardless of which of these camera types you choose, CameraProxy makes the video available in JPEG, WebP, PNG, and M-JPEG formats.  (you can also request an mjpeg stream with WebP or PNG encoding, by using advanced encoding parameters)
 
 ## Standard output formats
