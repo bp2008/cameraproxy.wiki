@@ -1,1 +1,3 @@
-Welcome to the cameraproxy wiki!
+[Setup Guide]
+
+[Guide to Image URLs]
