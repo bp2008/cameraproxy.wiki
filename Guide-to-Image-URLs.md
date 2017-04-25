@@ -2,7 +2,7 @@ CameraProxy can open most IP cameras via the `jpg`, `mjpg`, and `vlc_transcode` 
 
 ## Version Compatibility Note
 
-The `image/` segment of the URL is new since CameraProxy version 1.6
+The `image/` segment of the URL is new since CameraProxy version 1.6.
 
 e.g. For CameraProxy 1.6 the correct URL format is:  `http://cameraproxy:44456/image/cameraid.jpg`  
 
