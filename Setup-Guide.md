@@ -6,7 +6,11 @@ Download the application from the [releases](https://github.com/bp2008/camerapro
 
 ## Step 2
 
-Test for errors with the default configuration by running `MJpegCameraProxyCmd.exe`.  A console window should appear and tell you that the service is listening on port `44456`.  If all goes well, you should be able to close the application without doing anything else.
+Run MjpegCameraProxy.exe.  A "Service Manager" window should appear.
+
+![Service Manager](http://i.imgur.com/YR57Qgv.png)
+
+Test for errors with the default configuration by clicking `Command Line Test`.  This button simply launches `MJpegCameraProxyCmd.exe`.  A console window should appear and tell you that the service is listening on port `44456`.  If all goes well, you should be able to close the console window without doing anything else.
 
 ## Step 3
 
@@ -26,13 +30,13 @@ Create a rule allowing traffic on the selected port(s) in Windows Firewall and a
 
 ## Step 5
 
-Run `Install_Service.bat` as Administrator.  You should be able to do this by right-clicking the file and choosing `Run as administrator`.
+In the Service Manager, click `Install Service`.
 
 Once the service is installed, it will start automatically after Windows is finished booting up.
 
 ## Step 6
 
-Since you just installed the service, it has not been started yet.  Run `Start_Service.bat` as Administrator.
+Since you just installed the service and haven't rebooted, it has not been started yet.  Click `Start Service`.
 
 ## Step 7
 
